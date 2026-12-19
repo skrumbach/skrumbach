@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T17:00:34.193Z",
+ "updated": "2026-12-19T21:14:51.365Z",
  "values": {
   "age": 464,
-  "alerts": 121,
-  "cacheHit": 62.2,
-  "cpu": 24,
+  "alerts": 122,
+  "cacheHit": 59.4,
+  "cpu": 24.8,
   "decode": 8,
   "fan": 3286,
   "flux": "2.10.2",
@@ -16,23 +16,23 @@
   "model": "Qwen4-35B-A3B-OBLITERATED",
   "nodes": 3,
   "nodesReady": 2,
-  "pods": 225,
-  "requests7d": 56521,
+  "pods": 226,
+  "requests7d": 57524,
   "slotsBusy": 4,
   "talos": "1.14.8",
-  "tokens7d": 50220254,
+  "tokens7d": 49183352,
   "uptime": 4,
   "vramTotal": 31.9,
   "vramUsed": 29.2
  },
  "missing": [
-  "vramUsed",
-  "gpuTemp",
-  "gpuPower",
-  "vramTotal",
-  "decode",
-  "model",
   "slotsBusy",
+  "vramTotal",
+  "gpuTemp",
+  "decode",
+  "vramUsed",
+  "gpuPower",
+  "model",
   "fan"
  ]
 }
